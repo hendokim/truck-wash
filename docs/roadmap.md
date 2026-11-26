@@ -7,7 +7,7 @@
 - [x] CLAUDE.md, README, PRD·데이터 항목·결정 기록 문서
 - [x] Supabase 연결 코드, 첫 DB 스키마 SQL
 - [x] 톤급 타입과 "들어갈 수 있는지" 판단 함수
-- [ ] GitHub 저장소 만들고 올리기
+- [x] GitHub 저장소 만들고 올리기 (hendokim/truck-wash)
 - [ ] Supabase 프로젝트 2개 만들기 (개발용 / 실서비스용) → 개발용에 `supabase/migrations/0001_init.sql` 실행 → `.env` 채우기
 - [ ] Expo(EAS) 프로젝트 연결
 - [ ] 앱 이름(가칭) 정하기
