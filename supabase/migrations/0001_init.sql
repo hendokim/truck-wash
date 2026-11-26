@@ -19,6 +19,7 @@ create table public.admins (
 alter table public.admins enable row level security;
 create policy "운영자는 운영자 목록 보기" on public.admins
   for select to authenticated using (user_id = (select auth.uid()));
+grant select on public.admins to authenticated;
 
 create function public.is_admin()
 returns boolean
@@ -84,6 +85,9 @@ create policy "누구나 운영 중인 세차장 보기" on public.washes
   for select to anon, authenticated using (status = 'active');
 create policy "운영자는 모든 세차장 보기·고치기" on public.washes
   for all to authenticated using ((select public.is_admin())) with check ((select public.is_admin()));
+-- 프로젝트를 만들 때 "새 표에 API 접근 자동 허용"을 껐으므로 표마다 직접 허용해요. (실제로 볼 수 있는 줄은 위 보안 규칙이 정해요)
+grant select on public.washes to anon, authenticated;
+grant insert, update, delete on public.washes to authenticated;
 
 -- ───── 톤급별 가격 ─────
 create table public.wash_prices (
@@ -102,6 +106,8 @@ create policy "누구나 가격 보기" on public.wash_prices
   );
 create policy "운영자는 가격 고치기" on public.wash_prices
   for all to authenticated using ((select public.is_admin())) with check ((select public.is_admin()));
+grant select on public.wash_prices to anon, authenticated;
+grant insert, update, delete on public.wash_prices to authenticated;
 
 -- ───── 내 주변 세차장 (앱에서 supabase.rpc('washes_nearby', {...}) 로 불러요) ─────
 create function public.washes_nearby(p_lat double precision, p_lng double precision, p_radius_m integer default 30000)
