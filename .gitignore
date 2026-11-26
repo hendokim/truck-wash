@@ -41,3 +41,6 @@ example
 # generated native folders
 /ios
 /android
+
+# 환경 변수 (키가 들어 있어서 올리지 않아요)
+.env

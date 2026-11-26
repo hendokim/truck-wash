@@ -1,56 +1,32 @@
-# Welcome to your Expo app 👋
+# 화물차 세차장 지도 (가칭)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+내 차 톤급에 맞는 세차장을 지도에서 찾고, 세차권까지 살 수 있는 앱이에요.
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 처음 실행하기
 
 ```bash
-npm run reset-project
+npm install
+cp .env.example .env   # 값 채우기
+npm start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## 자주 쓰는 명령
 
-### Other setup steps
+| 명령 | 하는 일 |
+|---|---|
+| `npm start` | 개발 서버 시작 (Expo Go 또는 개발 빌드로 열기) |
+| `npm run check` | lint + 타입 검사 |
+| `npx expo install <패키지>` | SDK에 맞는 버전으로 패키지 추가 |
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 폴더 구성
 
-## Learn more
+```
+src/app/          화면 (Expo Router: 파일 하나 = 화면 하나)
+src/components/   화면에서 쓰는 부품
+src/lib/          서버 연결, 계산 등 화면이 아닌 코드
+src/types/        세차장·톤급 같은 데이터 모양 정의
+supabase/         DB 변경 SQL (번호 순서대로 실행)
+docs/             기획(PRD), 데이터 항목, 단계 계획, 결정 기록
+```
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+자세한 계획은 [docs/roadmap.md](docs/roadmap.md) 를 보세요.
