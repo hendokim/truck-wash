@@ -19,7 +19,7 @@ export default function Index() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>화물차 세차장 지도</Text>
+      <Text style={styles.title}>트럭워시</Text>
       <Text style={styles.body}>톤급: {TON_CLASSES.map((t) => TON_CLASS_LABEL[t]).join(' · ')}</Text>
       <Text style={styles.body}>서버: {server}</Text>
     </View>

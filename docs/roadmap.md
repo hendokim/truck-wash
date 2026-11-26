@@ -10,7 +10,7 @@
 - [x] GitHub 저장소 만들고 올리기 (hendokim/truck-wash)
 - [ ] Supabase 프로젝트 2개 만들기 (개발용 / 실서비스용) → 개발용에 `supabase/migrations/0001_init.sql` 실행 → `.env` 채우기
 - [ ] Expo(EAS) 프로젝트 연결
-- [ ] 앱 이름(가칭) 정하기
+- [x] 앱 이름(가칭) 정하기 → 트럭워시
 - [ ] 첫 권역 정하기
 
 ## 1단계: 검증과 데이터 (1~2주)

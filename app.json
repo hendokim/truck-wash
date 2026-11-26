@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "truckwash-map",
-    "slug": "truckwash-map",
+    "name": "트럭워시",
+    "slug": "truck-wash",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "truckwashmap",
+    "scheme": "truckwash",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
